@@ -35,7 +35,7 @@ El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en cla
 
 ### Véalo en acción
 
-🎬 **[Video de presentación (1 minuto)](videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español.
+🎬 **[Descargar el video de presentación (MP4, 1 minuto)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español. Las animaciones de abajo muestran lo mismo sin descargar nada.
 
 **Bloques y texto son el mismo programa:** cambias el texto y el bloque cambia.
 
@@ -93,7 +93,7 @@ The goal is to make learning and teaching electronics easy, at home or in the cl
 
 ### See it in action
 
-🎬 **[Presentation video (1 minute)](videos/presentacion-en.mp4)** · silent, with English captions.
+🎬 **[Download the presentation video (MP4, 1 minute)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)** · silent, with English captions. The animations below show the same without downloading anything.
 
 **Blocks and text are the same program:** change the text and the block changes.
 
@@ -132,7 +132,7 @@ Axom BASIC é um editor para programar placas **Arduino** e **ESP32** com blocos
 
 🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
-🎬 Vídeo de apresentação (1 minuto, legendas em inglês): [videos/presentacion-en.mp4](videos/presentacion-en.mp4)
+🎬 Vídeo de apresentação (1 minuto, legendas em inglês): [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
 ## Français
 
@@ -140,7 +140,7 @@ Axom BASIC est un éditeur pour programmer des cartes **Arduino** et **ESP32** a
 
 🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
 
-🎬 Vidéo de présentation (1 minute, sous-titres en anglais) : [videos/presentacion-en.mp4](videos/presentacion-en.mp4)
+🎬 Vidéo de présentation (1 minute, sous-titres en anglais) : [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
 ---
 
