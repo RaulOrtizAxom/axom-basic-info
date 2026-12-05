@@ -33,6 +33,22 @@ El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en cla
 - **App de teléfono de prueba.** La placa envía datos a una app y recibe órdenes de ella.
 - **Sin instalar nada.** Todo el editor es un solo archivo que se abre con doble clic, también sin internet.
 
+### Véalo en acción
+
+🎬 **[Video de presentación (1 minuto)](videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español.
+
+**Bloques y texto son el mismo programa:** cambias el texto y el bloque cambia.
+
+![Se cambia WAIT 3000 por 1000 en el texto y el bloque Esperar pasa a 1000 ms](imagenes/texto-es.gif)
+
+**La placa virtual ejecuta el programa** y el editor genera el código real para Arduino.
+
+![El semáforo corre en el Arduino virtual y después se muestra el código C++ generado](imagenes/semaforo-es.gif)
+
+**Con sensores:** se seca el suelo, se enciende el LED rojo y la bomba; alguien se acerca al sensor de proximidad.
+
+![Invernadero: el sensor de humedad baja, se encienden el LED rojo y la bomba, y el sensor IR detecta a alguien](imagenes/invernadero-es.gif)
+
 | Semáforo con Arduino Uno | Decimales y azar con ESP32 |
 |---|---|
 | ![Bloques del semáforo y la placa Arduino virtual con tres LED](imagenes/semaforo.png) | ![Termómetro con decimales en un ESP32 virtual con un potenciómetro](imagenes/esp32-decimales.png) |
@@ -75,6 +91,24 @@ The goal is to make learning and teaching electronics easy, at home or in the cl
 - **Test phone app.** The board sends data to an app and receives commands from it.
 - **Nothing to install.** The whole editor is a single file that opens with a double click, even offline.
 
+### See it in action
+
+🎬 **[Presentation video (1 minute)](videos/presentacion-en.mp4)** · silent, with English captions.
+
+**Blocks and text are the same program:** change the text and the block changes.
+
+![WAIT 3000 is changed to 1000 in the text and the Wait block becomes 1000 ms](imagenes/texto-en.gif)
+
+**The virtual board runs the program** and the editor generates real code for Arduino.
+
+![The traffic light runs on the virtual Arduino, then the generated C++ code is shown](imagenes/semaforo-en.gif)
+
+**With sensors:** the soil dries out, the red LED and the pump turn on; someone comes near the proximity sensor.
+
+![Greenhouse: soil moisture drops, the red LED and the pump turn on, and the IR sensor detects someone](imagenes/invernadero-en.gif)
+
+*The editor is shown in English; the comments inside the example programs are in Spanish.*
+
 ### Where it is going
 
 - Testing with real boards in classrooms.
@@ -98,11 +132,15 @@ Axom BASIC é um editor para programar placas **Arduino** e **ESP32** com blocos
 
 🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
+🎬 Vídeo de apresentação (1 minuto, legendas em inglês): [videos/presentacion-en.mp4](videos/presentacion-en.mp4)
+
 ## Français
 
 Axom BASIC est un éditeur pour programmer des cartes **Arduino** et **ESP32** avec des blocs qui sont aussi du texte. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code pour la carte et fonctionne sans rien installer. Le but : rendre facile l'apprentissage et l'enseignement de l'électronique.
 
 🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
+
+🎬 Vidéo de présentation (1 minute, sous-titres en anglais) : [videos/presentacion-en.mp4](videos/presentacion-en.mp4)
 
 ---
 
