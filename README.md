@@ -1,20 +1,31 @@
 # Axom BASIC
 
-**Aprender y enseñar electrónica programando con bloques** · un proyecto de Axom Technologies LLC
+**Aprender y enseñar electrónica programando con bloques** · **Learn and teach electronics by programming with blocks**
+
+Un proyecto de / A project by Axom Technologies LLC
+
+[Español](#español) · [English](#english) · [Português](#português) · [Français](#français)
+
+> 🌐 **Idiomas / Languages:** el editor está por ahora en **español e inglés**; se añadirán más idiomas. · The editor is currently available in **Spanish and English**; more languages are planned.
+
+![El editor de Axom BASIC con el proyecto del invernadero: bloques a la izquierda y la placa Arduino virtual con sus sensores a la derecha · The Axom BASIC editor with the greenhouse project: blocks on the left and the virtual Arduino board with its sensors on the right](imagenes/invernadero.png)
+
+---
+
+## Español
 
 > Versión preliminar en desarrollo. Esta página presenta el proyecto; el código fuente todavía no es público.
 
-![El editor de Axom BASIC con el proyecto del invernadero: bloques a la izquierda y la placa Arduino virtual con sus sensores a la derecha](imagenes/invernadero.png)
-
-## Qué es
+### Qué es
 
 Axom BASIC es un editor para programar placas como **Arduino** y **ESP32** con bloques que se encajan. Cada bloque es también una línea de texto: se puede pasar de bloques a texto y de texto a bloques en cualquier momento. Así se empieza sin escribir código y se termina leyendo y escribiendo un programa de verdad.
 
 El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en clase.
 
-## Qué hace
+### Qué hace
 
-- **Bloques y texto a la vez.** El mismo programa en bloques y en un BASIC sencillo, en español o en inglés.
+- **Bloques y texto a la vez.** El mismo programa en bloques y en un BASIC sencillo.
+- **En dos idiomas.** El editor, la ayuda y los mensajes están en español y en inglés, y se cambia de idioma con un clic. Se añadirán más idiomas.
 - **Placa virtual.** El programa corre en el navegador sobre un Arduino Uno o un ESP32 dibujado, con sus LED, resistencias, relés, zumbadores, botones y sensores. Los sensores se mueven en su unidad: humedad en %, temperatura en °C.
 - **Circuito y lista de materiales.** Del programa sale la lista de componentes que hay que comprar y la tabla de conexiones pin a pin.
 - **Código real para la placa.** Genera C para ESP32 (ESP-IDF), C++ para Arduino y Python para Raspberry Pi.
@@ -26,22 +37,73 @@ El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en cla
 |---|---|
 | ![Bloques del semáforo y la placa Arduino virtual con tres LED](imagenes/semaforo.png) | ![Termómetro con decimales en un ESP32 virtual con un potenciómetro](imagenes/esp32-decimales.png) |
 
-## Hacia dónde va
+### Hacia dónde va
 
 - Probarlo con placas reales en clase.
 - Más componentes: sensor de distancia, temperatura y humedad del aire, servos, pantallas.
+- **Más idiomas** para el editor y la ayuda.
 - **Kits** con la placa y los componentes de cada proyecto.
 - Materiales para **escuelas** y profesores.
 - Un **asistente de IA** que ayude con proyectos más complejos.
 
 Pronto habrá videos y demostraciones antes de la primera versión definitiva.
 
-## Apoya el proyecto
+### Apoya el proyecto
 
-Las donaciones ayudan a seguir desarrollándolo: nuevos componentes, pruebas con placas reales, materiales para clase y kits. Puedes apoyarlo con el botón **Sponsor** de esta página o en [GitHub Sponsors](https://github.com/sponsors/RaulOrtizAxom).
+Las donaciones ayudan a seguir desarrollándolo: nuevos componentes, más idiomas, pruebas con placas reales, materiales para clase y kits. Puedes apoyarlo con el botón **Sponsor** de esta página o en [GitHub Sponsors](https://github.com/sponsors/RaulOrtizAxom).
 
 ---
 
-*In English:* Axom BASIC is a block and text editor to learn and teach electronics with Arduino and ESP32: a virtual board with real components, generated C/C++/Python code, and no installation. It is a preview in development; the source code is not public yet.
+## English
 
-Copyright © 2026 Axom Technologies LLC. Todos los derechos reservados. Las imágenes y textos de esta página no pueden reutilizarse sin permiso.
+> Preview version in development. This page presents the project; the source code is not public yet.
+
+### What it is
+
+Axom BASIC is an editor for programming boards such as **Arduino** and **ESP32** with blocks that snap together. Every block is also a line of text: you can switch from blocks to text and from text to blocks at any time. Learners start without typing code and end up reading and writing a real program.
+
+The goal is to make learning and teaching electronics easy, at home or in the classroom.
+
+### What it does
+
+- **Blocks and text at the same time.** The same program as blocks and as a simple BASIC.
+- **Two languages.** The editor, help and messages are in Spanish and English, and you switch with one click. More languages are planned.
+- **Virtual board.** The program runs in the browser on a drawn Arduino Uno or ESP32, with its LEDs, resistors, relays, buzzers, buttons and sensors. Sensors move in their own units: humidity in %, temperature in °C.
+- **Circuit and parts list.** The program gives the list of parts to buy and a pin-by-pin wiring table.
+- **Real code for the board.** It generates C for ESP32 (ESP-IDF), C++ for Arduino and Python for Raspberry Pi.
+- **Recognizes the board** plugged in by USB (ESP32 or Arduino) from Chrome or Edge.
+- **Test phone app.** The board sends data to an app and receives commands from it.
+- **Nothing to install.** The whole editor is a single file that opens with a double click, even offline.
+
+### Where it is going
+
+- Testing with real boards in classrooms.
+- More parts: distance sensor, air temperature and humidity, servos, displays.
+- **More languages** for the editor and its help.
+- **Kits** with the board and the parts for each project.
+- Materials for **schools** and teachers.
+- An **AI assistant** to help with more complex projects.
+
+Videos and demos are coming before the first final version.
+
+### Support the project
+
+Donations help keep it growing: new parts, more languages, testing with real boards, classroom materials and kits. You can support it with the **Sponsor** button on this page or on [GitHub Sponsors](https://github.com/sponsors/RaulOrtizAxom).
+
+---
+
+## Português
+
+Axom BASIC é um editor para programar placas **Arduino** e **ESP32** com blocos que também são texto. Tem uma placa virtual com LEDs, sensores e relés, gera código real para a placa e funciona sem instalar nada. O objetivo é tornar fácil aprender e ensinar eletrônica.
+
+🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
+
+## Français
+
+Axom BASIC est un éditeur pour programmer des cartes **Arduino** et **ESP32** avec des blocs qui sont aussi du texte. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code pour la carte et fonctionne sans rien installer. Le but : rendre facile l'apprentissage et l'enseignement de l'électronique.
+
+🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
+
+---
+
+Copyright © 2026 Axom Technologies LLC. Todos los derechos reservados · All rights reserved. Las imágenes y textos de esta página no pueden reutilizarse sin permiso · The images and text on this page may not be reused without permission.
