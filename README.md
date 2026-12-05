@@ -107,7 +107,6 @@ The goal is to make learning and teaching electronics easy, at home or in the cl
 
 ![Greenhouse: soil moisture drops, the red LED and the pump turn on, and the IR sensor detects someone](imagenes/invernadero-en.gif)
 
-*The editor is shown in English; the comments inside the example programs are in Spanish.*
 
 ### Where it is going
 
