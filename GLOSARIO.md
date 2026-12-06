@@ -1,9 +1,99 @@
-# Glosario de Axom BASIC / Axom BASIC glossary
+# Axom BASIC glossary / Glosario de Axom BASIC
 
-[Español](#español) · [English](#english)
+[English](#english) · [Español](#español) · [Kiswahili](#kiswahili) · [Bahasa Indonesia](#bahasa-indonesia)
+
+## English
+### Axom BASIC programming terms
+
+- **RUN · Editor action** — Use “Simulate program” or run the virtual board. RUN is the name of the action in this version.
+
+- **PRINT · Output** — Displays a number, text or list. Example: `PRINT 2 + 3`.
+
+- **LET · Assignment** — Stores a value. The first assignment establishes the variable's type. Example: `LET count = 0`.
+
+- **IF … THEN … ELSE … END IF · Decision** — Runs one branch based on a condition. ELSE is optional.
+
+- **DO WHILE, DO UNTIL and EXIT DO · Loops** — WHILE repeats when its condition is true. UNTIL stops when its condition is true. EXIT DO leaves the nearest enclosing loop.
+
+- **SUB … END SUB, CALL and LOCAL** — Use `SUB Show(amount)` and `CALL Show(3)` to pass an integer by value. Declare `LOCAL total = amount * 2` directly inside the procedure. Each call initializes its own local variables. Libraries let you reuse procedures offline.
+
+- **GOTO · Undecided** — A jump to a label or numbered line in traditional BASIC.
+
+- **Comments, strings and names** — Write comments in your preferred language. The editor preserves comments, strings and identifiers exactly when you change the interface language.
+
+### Arduino Uno and ESP32 · wiring, readings, and communication
+
+Select the exact board profile. Verify the physical pins and voltage levels before wiring a circuit.
+
+#### Button and digital output
+
+Connect a button between the input and GND. INPUT_PULLUP makes the idle level HIGH, and pressing the button pulls it LOW. IF translates that level into the LED output. Try it on the virtual board without wiring.
+
+```basic
+CONST BOTON = 4
+CONST LED = 5
+PINMODE BOTON, INPUT_PULLUP
+PINMODE LED, OUTPUT
+DO
+    IF DIGITALREAD(BOTON) = LOW THEN
+        DIGITALWRITE LED, HIGH
+    ELSE
+        DIGITALWRITE LED, LOW
+    END IF
+    WAIT 20
+LOOP
+```
+
+#### Analog reading and telemetry
+
+Use A0 for SENSOR on the Uno profile (write 14 in Axom) or GPIO 34 on the ESP32 profile (change 14 to 34). ANALOGREAD returns a raw reading. Conversion to degrees depends on the sensor. EVERY samples once a second and SEND publishes it on the lectura channel.
+
+```basic
+CONST SENSOR = 14
+LET lectura = 0
+EVERY 1000
+    lectura = ANALOGREAD(SENSOR)
+    SEND "lectura", lectura
+END EVERY
+DO
+    WAIT 100
+LOOP
+```
+
+#### Procedure and control messages
+
+SUB groups the instructions. CALL turns on the output once at startup. ON RECEIVE then handles serial messages such as salida=0 or salida=1. Test digital inputs, telemetry, and messages in the simulator before using a physical board.
+
+```basic
+CONST LED = 5
+PINMODE LED, OUTPUT
+SUB Encender
+    DIGITALWRITE LED, HIGH
+END SUB
+CALL Encender
+ON RECEIVE "salida"
+    IF RECEIVED = 0 THEN
+        DIGITALWRITE LED, LOW
+    ELSE
+        CALL Encender
+    END IF
+END ON
+DO
+    WAIT 100
+LOOP
+```
+
+### Test path · from editor to virtual board
+
+- Simulate `PRINT 2 + 3` and check for 5. Edit a value through the blocks, save the project and reopen it.
+
+- Build a conditional loop. Park a nested group and reconnect it, then compare the BASIC and simulation output.
+
+- Open the LED blink example in “Blocks + board” and verify that HIGH and LOW alternate.
+
+- Use the button example to check how a digital input changes an output on the virtual board.
 
 ## Español
-
 ### Glosario de Axom BASIC 0.9
 
 Las palabras clave y los nombres de constantes se reconocen en mayúsculas o minúsculas. La sangría ayuda a leer el programa y es opcional.
@@ -273,94 +363,60 @@ El estado de cada término indica cómo se puede usar hoy en el editor.
 
 - **Expresión, argumento y ámbito** — Una expresión produce un valor o una condición. Un argumento es lo que se entrega en una llamada, como el `2` en `Señal(2)`. El ámbito indica en qué parte del programa se puede usar un nombre.
 
-## English
+## Kiswahili
 
-### Axom BASIC programming terms
+### Mwongozo wa kuanza
 
-- **RUN · Editor action** — Use “Simulate program” or run the virtual board. RUN is the name of the action in this version.
+Chagua wasifu wa ubao unaotumia. Unaweza kuandika Axom BASIC au kupanga vizuizi. Jaribu programu kwenye kiigaji, kisha linganisha Axom BASIC na msimbo wa ubao.
 
-- **PRINT · Output** — Displays a number, text or list. Example: `PRINT 2 + 3`.
+| Amri | Kazi yake |
+| --- | --- |
+| `LET` | Huweka thamani kwenye kigeu, kwa mfano `LET idadi = 2`. |
+| `PRINT` | Huonyesha maandishi au nambari katika matokeo. |
+| `IF … THEN … ELSE … END IF` | Huchagua maagizo kulingana na sharti. |
+| `DO WHILE … LOOP` | Hurudia maagizo wakati sharti ni kweli. |
+| `SUB … END SUB` na `CALL` | Hufafanua na kuita utaratibu unaoweza kutumiwa tena. |
+| `LOCAL` | Hufafanua kigeu cha ndani ya `SUB`. |
+| `PINMODE` na `DIGITALWRITE` | Huweka pini kama tokeo na kubadilisha kiwango chake cha kidijitali. |
 
-- **LET · Assignment** — Stores a value. The first assignment establishes the variable's type. Example: `LET count = 0`.
-
-- **IF … THEN … ELSE … END IF · Decision** — Runs one branch based on a condition. ELSE is optional.
-
-- **DO WHILE, DO UNTIL and EXIT DO · Loops** — WHILE repeats when its condition is true. UNTIL stops when its condition is true. EXIT DO leaves the nearest enclosing loop.
-
-- **SUB … END SUB, CALL and LOCAL** — Use `SUB Show(amount)` and `CALL Show(3)` to pass an integer by value. Declare `LOCAL total = amount * 2` directly inside the procedure. Each call initializes its own local variables. Libraries let you reuse procedures offline.
-
-- **GOTO · Undecided** — A jump to a label or numbered line in traditional BASIC.
-
-- **Comments, strings and names** — Write comments in your preferred language. The editor preserves comments, strings and identifiers exactly when you change the interface language.
-
-### Arduino Uno and ESP32 · wiring, readings, and communication
-
-Select the exact board profile. Verify the physical pins and voltage levels before wiring a circuit.
-
-#### Button and digital output
-
-Connect a button between the input and GND. INPUT_PULLUP makes the idle level HIGH, and pressing the button pulls it LOW. IF translates that level into the LED output. Try it on the virtual board without wiring.
+Jaribu mfano huu kwenye kiigaji. Matokeo yanapaswa kuwa `6`.
 
 ```basic
-CONST BOTON = 4
-CONST LED = 5
-PINMODE BOTON, INPUT_PULLUP
-PINMODE LED, OUTPUT
-DO
-    IF DIGITALREAD(BOTON) = LOW THEN
-        DIGITALWRITE LED, HIGH
-    ELSE
-        DIGITALWRITE LED, LOW
-    END IF
-    WAIT 20
-LOOP
-```
-
-#### Analog reading and telemetry
-
-Use A0 for SENSOR on the Uno profile (write 14 in Axom) or GPIO 34 on the ESP32 profile (change 14 to 34). ANALOGREAD returns a raw reading. Conversion to degrees depends on the sensor. EVERY samples once a second and SEND publishes it on the lectura channel.
-
-```basic
-CONST SENSOR = 14
-LET lectura = 0
-EVERY 1000
-    lectura = ANALOGREAD(SENSOR)
-    SEND "lectura", lectura
-END EVERY
-DO
-    WAIT 100
-LOOP
-```
-
-#### Procedure and control messages
-
-SUB groups the instructions. CALL turns on the output once at startup. ON RECEIVE then handles serial messages such as salida=0 or salida=1. Test digital inputs, telemetry, and messages in the simulator before using a physical board.
-
-```basic
-CONST LED = 5
-PINMODE LED, OUTPUT
-SUB Encender
-    DIGITALWRITE LED, HIGH
+SUB OnyeshaMaraMbili(idadi)
+    LOCAL jumla = idadi * 2
+    PRINT jumla
 END SUB
-CALL Encender
-ON RECEIVE "salida"
-    IF RECEIVED = 0 THEN
-        DIGITALWRITE LED, LOW
-    ELSE
-        CALL Encender
-    END IF
-END ON
-DO
-    WAIT 100
-LOOP
+
+CALL OnyeshaMaraMbili(3)
 ```
 
-### Test path · from editor to virtual board
+[Rejea kamili kwa Kiingereza](#english)
 
-- Simulate `PRINT 2 + 3` and check for 5. Edit a value through the blocks, save the project and reopen it.
+## Bahasa Indonesia
 
-- Build a conditional loop. Park a nested group and reconnect it, then compare the BASIC and simulation output.
+### Panduan awal
 
-- Open the LED blink example in “Blocks + board” and verify that HIGH and LOW alternate.
+Pilih profil papan yang kamu gunakan. Kamu dapat menulis Axom BASIC atau menyusun blok. Uji program di simulator, lalu bandingkan Axom BASIC dengan kode untuk papan tujuan.
 
-- Use the button example to check how a digital input changes an output on the virtual board.
+| Perintah | Kegunaan |
+| --- | --- |
+| `LET` | Menyimpan nilai dalam variabel, misalnya `LET jumlah = 2`. |
+| `PRINT` | Menampilkan teks atau angka pada keluaran. |
+| `IF … THEN … ELSE … END IF` | Memilih instruksi berdasarkan kondisi. |
+| `DO WHILE … LOOP` | Mengulang instruksi selama kondisi bernilai benar. |
+| `SUB … END SUB` dan `CALL` | Mendefinisikan dan memanggil prosedur yang dapat digunakan kembali. |
+| `LOCAL` | Mendefinisikan variabel lokal di dalam `SUB`. |
+| `PINMODE` dan `DIGITALWRITE` | Mengatur pin sebagai keluaran dan mengubah level digitalnya. |
+
+Coba contoh ini di simulator. Keluaran yang diharapkan adalah `6`.
+
+```basic
+SUB TampilkanGanda(jumlah)
+    LOCAL hasil = jumlah * 2
+    PRINT hasil
+END SUB
+
+CALL TampilkanGanda(3)
+```
+
+[Referensi lengkap dalam bahasa Inggris](#english)
