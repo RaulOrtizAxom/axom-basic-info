@@ -10,13 +10,21 @@ A project by / Un proyecto de Axom Technologies LLC
 
 > **Languages:** English is the default on this page. Spanish, Portuguese, French, Swahili, and Indonesian are also available here. The glossary includes an introductory guide in Swahili and Indonesian.
 
-![El editor de Axom BASIC con el proyecto del invernadero: bloques a la izquierda y la placa Arduino virtual con sus sensores a la derecha · The Axom BASIC editor with the greenhouse project: blocks on the left and the virtual Arduino board with its sensors on the right](imagenes/invernadero.png)
+![The Axom BASIC greenhouse project: blocks on the left and a virtual Arduino with sensors on the right](imagenes/invernadero.png)
 
 ---
 
 ## English
 
 > Preview version in development. This page presents the project; the source code is not public yet.
+
+### Start here
+
+1. **Watch the one-minute demo.** Follow a program from blocks to text and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
+2. **Read a short program.** In the [glossary and examples](GLOSARIO.md#english), start with the button and LED example to see how an input, an `IF` condition, and an output fit together.
+3. **Try a classroom discussion.** In the [greenhouse demo](imagenes/invernadero-en.gif), predict when the relay will turn on. Then compare your prediction with what the virtual board does.
+
+The videos and glossary are available from this public page. If you are testing a preview of the editor, use the same examples to compare what you expect with what the simulator shows. [Share a question or report a problem](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
 
 ### What it is
 
@@ -72,6 +80,14 @@ Donations help keep it growing: new parts, more languages, testing with real boa
 ## Español
 
 > Versión preliminar en desarrollo. Esta página presenta el proyecto; el código fuente todavía no es público.
+
+### Por dónde empezar
+
+1. **Mira la demostración de un minuto.** Sigue un programa desde los bloques hasta el texto y la placa virtual. [Video en español](videos/presentacion-es.mp4)
+2. **Lee un programa corto.** Empieza por el botón y el LED del [glosario con ejemplos](GLOSARIO.md#español) para ver cómo se relacionan una entrada, una condición `IF` y una salida.
+3. **Úsalo en clase.** En la [demostración del invernadero](imagenes/invernadero-es.gif), predice cuándo se encenderá el relé y compara tu respuesta con lo que hace la placa virtual.
+
+Los videos y el glosario se pueden consultar desde esta página pública. Si estás probando una versión preliminar del editor, usa los mismos ejemplos para contrastar tu predicción con lo que muestra el simulador. [Comparte una pregunta o reporta un problema](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
 
 ### Qué es
 
