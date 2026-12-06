@@ -1,5 +1,7 @@
 # Axom BASIC
 
+[Glosario y ejemplos / Glossary and examples](GLOSARIO.md)
+
 **Aprender y enseñar electrónica programando con bloques** · **Learn and teach electronics by programming with blocks**
 
 Un proyecto de / A project by Axom Technologies LLC
