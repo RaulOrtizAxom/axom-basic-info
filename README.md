@@ -2,7 +2,7 @@
 
 [Glossary and examples / Glosario y ejemplos](GLOSARIO.md) · [Electronics tutorials / Tutoriales de electrónica](tutoriales/README.md)
 
-**Learn and teach electronics by programming with blocks** · **Aprender y enseñar electrónica programando con bloques**
+**Learn electronics and programming in one environment** · **Aprender electrónica y programación en un solo entorno**
 
 A project by / Un proyecto de Axom Technologies LLC
 
@@ -28,12 +28,35 @@ The videos and glossary are available from this public page. If you are testing 
 
 ### What it is
 
-Axom BASIC is an editor for programming boards such as **Arduino** and **ESP32** with blocks that snap together. Every block is also a line of text: you can switch from blocks to text and from text to blocks at any time. Learners start without typing code and end up reading and writing a real program.
+Axom BASIC is **one learning environment for electronics and programming**. A learner can start by reading a resistor, build circuits with LEDs and transistors without any board, then program an **Arduino** or **ESP32** with blocks that are also text, and finally combine both in projects with sensors, motors and connected apps.
 
-The goal is to make learning and teaching electronics easy, at home or in the classroom.
+The goal is that students do not learn electronics *or* programming, but **both together**: the base for **IoT**, **mechatronics**, robotics and any future project that mixes circuits and code, at home or in the classroom.
+
+### One environment, step by step
+
+Every screen has the same layout: tools on the left, the canvas in the middle, values and code on the right, and a status line at the bottom. A teacher can stay in the first steps as long as needed and move on when the class is ready.
+
+| Step | Where | What the learner does |
+|---|---|---|
+| 1 · Learn | **Electronics → Learn** | Colour code, ceramic capacitors, Ohm's law, identify parts, symbols and circuits |
+| 2 · Design | **Electronics → Design** | Build circuits without a board: LEDs, resistors, diodes, transistors, sensors, motors; measure with a multimeter |
+| 3 · Program | **Program** | Blocks and Axom BASIC text, always the same program; simulate it step by step |
+| 4 · Board | **Board** | Run it on a virtual Arduino or ESP32 with its circuit, then on the real board |
+| 5 · Combine | Projects | Sensors, motors, relays and a phone app: IoT and mechatronics projects |
+
+| Learn: identify parts and circuits | Design: an automatic fan with an NTC and a transistor |
+|---|---|
+| ![Identify activity: which circuit is it? with four answers](imagenes/electronica-aprender-en.png) | ![Circuit design without a board: the NTC heats up, the transistor conducts and the motor turns](imagenes/electronica-disenar-en.png) |
+
+### From BASIC to C, C++ and Python
+
+Axom BASIC is the starting language, simple enough to read on day one. The editor translates each program into **C for ESP32**, **C++ for Arduino** and **Python for Raspberry Pi**, and the **Compare** view puts them side by side. Learners see that an `IF`, a loop or a pin is the same idea in every language, so moving on to C, C++ or Python later is a next step, not a fresh start. Blocks and Axom BASIC text can both be edited, and every change shows up at once in the C, C++ or Python code.
+
+![Blocks, Axom BASIC and the generated Python shown side by side in the Compare view](imagenes/comparar-python-en.png)
 
 ### What it does
 
+- **Electronics without a board.** Colour code, Ohm's law, identify activity and a circuit designer with 17 parts: resistors, potentiometer, LDR, NTC, capacitors, diodes, zener, LEDs, RGB LED, NPN and PNP transistors, buzzer and motor. [Step-by-step tutorials](tutoriales/README.md).
 - **Blocks and text at the same time.** The same program as blocks and as a simple BASIC.
 - **Two languages.** The editor, help and messages are in Spanish and English, and you switch with one click. More languages are planned.
 - **Virtual board.** The program runs in the browser on a drawn Arduino Uno or ESP32, with its LEDs, resistors, relays, buzzers, buttons and sensors. Sensors move in their own units: humidity in %, temperature in °C.
@@ -63,7 +86,8 @@ The goal is to make learning and teaching electronics easy, at home or in the cl
 ### Where it is going
 
 - Testing with real boards in classrooms.
-- More parts: distance sensor, air temperature and humidity, servos, displays.
+- **Combined projects:** IoT and mechatronics lessons that join the circuit, the program and the board.
+- More parts: 555 timer, relays, distance sensor, air temperature and humidity, servos, displays.
 - **More languages** for the editor and its help.
 - **Kits** with the board and the parts for each project.
 - Materials for **schools** and teachers.
@@ -91,12 +115,35 @@ Los videos y el glosario se pueden consultar desde esta página pública. Si est
 
 ### Qué es
 
-Axom BASIC es un editor para programar placas como **Arduino** y **ESP32** con bloques que se encajan. Cada bloque es también una línea de texto: se puede pasar de bloques a texto y de texto a bloques en cualquier momento. Así se empieza sin escribir código y se termina leyendo y escribiendo un programa de verdad.
+Axom BASIC es **un solo entorno para aprender electrónica y programación**. El estudiante puede empezar leyendo una resistencia, armar circuitos con LED y transistores sin ninguna placa, después programar un **Arduino** o un **ESP32** con bloques que también son texto y, al final, combinar las dos cosas en proyectos con sensores, motores y apps conectadas.
 
-El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en clase.
+El objetivo es que no se aprenda electrónica *o* programación, sino **las dos juntas**: la base para **IoT**, **mecatrónica**, robótica y cualquier proyecto futuro que una circuitos y código, en casa o en clase.
+
+### Un solo entorno, paso a paso
+
+Todas las pantallas tienen la misma forma: las herramientas a la izquierda, el lienzo en el centro, los valores y el código a la derecha y una línea de estado abajo. El profesor puede quedarse en los primeros pasos el tiempo que haga falta y avanzar cuando la clase esté lista.
+
+| Paso | Dónde | Qué hace el estudiante |
+|---|---|---|
+| 1 · Aprender | **Electrónica → Aprender** | Código de colores, capacitores cerámicos, ley de Ohm, identificar componentes, símbolos y circuitos |
+| 2 · Diseñar | **Electrónica → Diseñar** | Armar circuitos sin placa: LED, resistencias, diodos, transistores, sensores, motores; medir con el multímetro |
+| 3 · Programar | **Programa** | Bloques y texto Axom BASIC, siempre el mismo programa; simularlo paso a paso |
+| 4 · Placa | **Placa** | Ejecutarlo en un Arduino o ESP32 virtual con su circuito y después en la placa real |
+| 5 · Combinar | Proyectos | Sensores, motores, relés y una app de teléfono: proyectos de IoT y mecatrónica |
+
+| Aprender: identificar componentes y circuitos | Diseñar: un ventilador automático con NTC y transistor |
+|---|---|
+| ![Actividad Identificar: ¿qué circuito es?, con cuatro respuestas](imagenes/electronica-aprender-es.png) | ![Diseño de circuitos sin placa: la NTC se calienta, el transistor conduce y el motor gira](imagenes/electronica-disenar-es.png) |
+
+### De BASIC a C, C++ y Python
+
+Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer día. El editor traduce cada programa a **C para ESP32**, **C++ para Arduino** y **Python para Raspberry Pi**, y la vista **Comparar** los pone uno al lado del otro. El estudiante ve que un `IF`, un ciclo o un pin son la misma idea en todos los lenguajes; así, pasar después a C, C++ o Python es un paso más y no empezar de cero. Se puede editar tanto en bloques como en el texto Axom BASIC, y cada cambio se ve al instante en el código C, C++ o Python.
+
+![Bloques, Axom BASIC y el Python generado, uno al lado del otro en la vista Comparar](imagenes/comparar-python-es.png)
 
 ### Qué hace
 
+- **Electrónica sin placa.** Código de colores, ley de Ohm, actividad Identificar y un diseñador de circuitos con 17 componentes: resistencias, potenciómetro, LDR, NTC, capacitores, diodos, zener, LED, LED RGB, transistores NPN y PNP, zumbador y motor. [Tutoriales paso a paso](tutoriales/README.md).
 - **Bloques y texto a la vez.** El mismo programa en bloques y en un BASIC sencillo.
 - **En dos idiomas.** El editor, la ayuda y los mensajes están en español y en inglés, y se cambia de idioma con un clic. Se añadirán más idiomas.
 - **Placa virtual.** El programa corre en el navegador sobre un Arduino Uno o un ESP32 dibujado, con sus LED, resistencias, relés, zumbadores, botones y sensores. Los sensores se mueven en su unidad: humedad en %, temperatura en °C.
@@ -129,7 +176,8 @@ El objetivo es que aprender y enseñar electrónica sea fácil, en casa o en cla
 ### Hacia dónde va
 
 - Probarlo con placas reales en clase.
-- Más componentes: sensor de distancia, temperatura y humedad del aire, servos, pantallas.
+- **Proyectos combinados:** lecciones de IoT y mecatrónica que unen el circuito, el programa y la placa.
+- Más componentes: temporizador 555, relés, sensor de distancia, temperatura y humedad del aire, servos, pantallas.
 - **Más idiomas** para el editor y la ayuda.
 - **Kits** con la placa y los componentes de cada proyecto.
 - Materiales para **escuelas** y profesores.
@@ -145,7 +193,7 @@ Las donaciones ayudan a seguir desarrollándolo: nuevos componentes, más idioma
 
 ## Português
 
-Axom BASIC é um editor para programar placas **Arduino** e **ESP32** com blocos que também são texto. Tem uma placa virtual com LEDs, sensores e relés, gera código real para a placa e funciona sem instalar nada. O objetivo é tornar fácil aprender e ensinar eletrônica.
+Axom BASIC é um único ambiente para aprender **eletrônica e programação**: ler componentes, montar circuitos sem placa e depois programar **Arduino** e **ESP32** com blocos que também são texto. Tem uma placa virtual com LEDs, sensores e relés, gera código real em C, C++ e Python e funciona sem instalar nada. É a base para projetos de IoT e mecatrônica.
 
 🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
@@ -153,7 +201,7 @@ Axom BASIC é um editor para programar placas **Arduino** e **ESP32** com blocos
 
 ## Français
 
-Axom BASIC est un éditeur pour programmer des cartes **Arduino** et **ESP32** avec des blocs qui sont aussi du texte. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code pour la carte et fonctionne sans rien installer. Le but : rendre facile l'apprentissage et l'enseignement de l'électronique.
+Axom BASIC est un environnement unique pour apprendre **l'électronique et la programmation** : lire les composants, monter des circuits sans carte, puis programmer **Arduino** et **ESP32** avec des blocs qui sont aussi du texte. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code en C, C++ et Python et fonctionne sans rien installer. C'est la base pour des projets d'IoT et de mécatronique.
 
 🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
 
