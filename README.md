@@ -1,6 +1,6 @@
 # Axom BASIC
 
-[Glossary and examples / Glosario y ejemplos](GLOSARIO.md)
+[Glossary and examples / Glosario y ejemplos](GLOSARIO.md) · [Electronics tutorials / Tutoriales de electrónica](tutoriales/README.md)
 
 **Learn and teach electronics by programming with blocks** · **Aprender y enseñar electrónica programando con bloques**
 
