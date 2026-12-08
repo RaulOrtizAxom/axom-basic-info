@@ -85,11 +85,11 @@ LOOP
 
 ### Test path · from editor to virtual board
 
-- Simulate `PRINT 2 + 3` and check for 5. Edit a value through the blocks, save the project and reopen it.
+- Simulate `PRINT 2 + 3` and check for 5. Change a value in the text, save the project and reopen it.
 
-- Build a conditional loop. Park a nested group and reconnect it, then compare the BASIC and simulation output.
+- Build a conditional loop with the instruction rail. Step through it and check that the highlighted line follows the program, then compare the BASIC and simulation output.
 
-- Open the LED blink example in “Blocks + board” and verify that HIGH and LOW alternate.
+- Open the LED blink example with the Editor and Board views and verify that HIGH and LOW alternate.
 
 - Use the button example to check how a digital input changes an output on the virtual board.
 
@@ -110,7 +110,7 @@ Las palabras clave y los nombres de constantes se reconocen en mayúsculas o min
 
 - **MILLIS()** — Milisegundos desde que arrancó la placa. `LET inicio = MILLIS()` y más tarde `MILLIS() - inicio` dice cuánto pasó.
 
-- **SUB nombre … END SUB · CALL nombre** — Un procedimiento: instrucciones con un nombre que se ejecutan con `CALL nombre`. Va en el nivel principal del programa, no dentro de otro bloque. Las variables son las mismas de todo el programa. Un SUB no puede llamarse a sí mismo.
+- **SUB nombre … END SUB · CALL nombre** — Un procedimiento: instrucciones con un nombre que se ejecutan con `CALL nombre`. Va en el nivel principal del programa, no dentro de otra estructura (`IF`, `DO`, `FOR`…). Las variables son las mismas de todo el programa. Un SUB no puede llamarse a sí mismo.
 
 - **EVERY milisegundos … END EVERY** — Se ejecuta solo cada tantos milisegundos, sin detener el programa: corre mientras el programa espera en sus `WAIT` o cuando ya terminó. No lleva `WAIT` ni ciclos sin fin, porque debe terminar enseguida. Sirve para leer un sensor cada segundo mientras el resto sigue.
 
@@ -118,7 +118,7 @@ Las palabras clave y los nombres de constantes se reconocen en mayúsculas o min
 
 - **ON RECEIVE "canal" … END ON · RECEIVED** — Se ejecuta cuando la app envía un dato por ese canal (la línea `led=1` por el puerto serie). Dentro, `RECEIVED` es el número que llegó. Como `EVERY`, no lleva `WAIT`.
 
-- **Placa + teléfono** — Con «Bloques + placa», si el programa usa `SEND` u `ON RECEIVE`, debajo de la placa aparece un teléfono de prueba: muestra cada dato que envía la placa y tiene un control para cada dato que recibe. Funciona sin hardware. Con «Conectar placa por USB» (Chrome o Edge en una PC) el teléfono habla con la placa de verdad por el cable.
+- **Placa + teléfono** — Con las vistas Editor y Placa, si el programa usa `SEND` u `ON RECEIVE`, debajo de la placa aparece un teléfono de prueba: muestra cada dato que envía la placa y tiene un control para cada dato que recibe. Funciona sin hardware. Con «Conectar placa por USB» (Chrome o Edge en una PC) el teléfono habla con la placa de verdad por el cable.
 
 - **WAIT milisegundos** — Espera entre 1 y 60000 milisegundos. Acepta un número o una constante.
 
@@ -160,23 +160,19 @@ Las palabras clave y los nombres de constantes se reconocen en mayúsculas o min
 
 - **Casos límite de las listas** — Se aplican en la simulación y los destinos compatibles: leer fuera de la lista da 0; cambiar una posición que no existe, o añadir a una lista con 100 elementos, no hace nada; `MIN`, `MAX` y `RANDOMITEM` de una lista vacía dan 0. La simulación avisa en cada caso con ⚠. En la simulación, `RANDOMITEM` elige siempre la misma secuencia para que puedas repetir la prueba; en la placa o la app es al azar de verdad.
 
-- **' nota  |  REM nota** — Comentario de una línea completa. No hace nada en la placa, aparece como bloque «Nota» y se copia al código C como `// nota`. Por ahora no se admite un comentario al final de una instrucción.
+- **' nota  |  REM nota** — Comentario de una línea completa. No hace nada en la placa y se copia al código C como `// nota`. Por ahora no se admite un comentario al final de una instrucción.
 
-#### Cómo usar el editor de bloques
+#### Cómo usar el editor
 
-- **Expresiones en los bloques** — Cada valor y cada operador de una cuenta o condición es una pieza: haz clic para editarla, desliza sobre un operador para cambiarlo o suelta encima una pieza de la paleta. Las partes anidadas se ven en su propio marco y los paréntesis escritos como ( … ). Suelta «Añadir condición» sobre una condición para unirle otra con AND u OR, «Negar» para ponerle o quitarle NOT y «Ampliar cálculo» sobre una cuenta para seguirla; los paréntesis necesarios se añaden solos.
+- **Barra de instrucciones** — A la izquierda están las instrucciones agrupadas por tema. Con un clic se inserta la instrucción elegida donde está el cursor, con su plantilla, la sangría correcta y su cierre (`END IF`, `LOOP`…). Con clic derecho se abre su ayuda. Todas están explicadas en el «Catálogo de instrucciones».
 
-- **Editar en vivo** — Haz clic en un valor, nombre, texto, nivel o comparador dentro de un bloque. El cambio se aplica mientras escribes si es válido; si no, el campo se marca en rojo y explica por qué. `Enter` confirma y `Esc` deshace la edición.
+- **Escribir y sangrar** — Los números de línea están a la izquierda del texto. `Tab` añade sangría y `Mayús+Tab` la quita. `Enter` mantiene la sangría de la línea y la aumenta después de una línea que abre una estructura, como `IF … THEN`, `DO` o `FOR`. `Ctrl+Z` deshace y `Ctrl+Y` rehace.
 
-- **Renombrar** — Editar el nombre de una `CONST` o de la primera asignación de una variable cambia todos sus usos en el programa.
+- **Errores** — Si una línea tiene un error, se marca en el editor y el mensaje explica por qué.
 
-- **Menú del bloque** — Clic derecho (o la tecla de menú) sobre un bloque: duplicar, añadir nota, contraer, desactivar, subir, bajar, eliminar y ayuda. Un bloque desactivado se guarda como `'- instrucción` y no se ejecuta.
+- **Traducción** — La vista Traducción muestra el código C, C++ o Python generado y resalta las líneas que corresponden a la línea donde está el cursor. Al hacer clic en una línea traducida se selecciona su línea Axom BASIC.
 
-- **Teclado** — `Supr` elimina el bloque seleccionado, `Ctrl+D` lo duplica, `Alt+↑/↓` lo mueve, `Ctrl+Z` deshace y `Ctrl+Y` rehace.
-
-- **Bloques sueltos y papelera** — Suelta una instrucción o un grupo en un espacio libre o en la zona de reposo para guardarlo como comentario. Reconéctalo a una guía compatible para reactivarlo. Para eliminarlo, usa la papelera o el menú del bloque.
-
-- **Reproducir en bloques** — Recorre la simulación iluminando cada bloque cuando se ejecuta.
+- **Reproducir línea a línea** — Recorre la simulación resaltando cada línea cuando se ejecuta. El paso a paso y la placa virtual también resaltan la línea en ejecución.
 
 - **Entradas simuladas** — Cada pin configurado como entrada aparece bajo «Simulación». Elige su nivel en reposo y, si quieres, el intervalo en milisegundos en que cambia al nivel contrario (por ejemplo, un botón pulsado de 500 a 800 ms). La simulación y la reproducción usan esos niveles.
 
@@ -186,7 +182,7 @@ El mismo programa Axom BASIC se traduce para distintos destinos. El destino deci
 
 - **Microcontrolador · Arduino Uno** — C++ para Arduino (un sketch `.ino` que se abre con el IDE de Arduino). Pines 0 a 13 y A0 a A5 (14 a 19). Tiene `INPUT` e `INPUT_PULLUP`, no `INPUT_PULLDOWN`. El Uno solo tiene 2 KB de memoria: las listas y los textos ocupan mucho.
 
-- **Placa virtual** — Con «Bloques + placa» el programa corre en una placa dibujada (Arduino Uno o ESP32, según el destino) en tiempo real y a la velocidad que elijas. Cada salida enciende un LED y cada entrada es un botón; el LED de la placa (L en el pin 13 del Uno, el azul en el GPIO 2 del ESP32) también se enciende. PRINT aparece en el monitor serie y el bloque que se ejecuta se ilumina. Si cambias el programa mientras corre, la placa vuelve a empezar.
+- **Placa virtual** — Con las vistas Editor y Placa el programa corre en una placa dibujada (Arduino Uno o ESP32, según el destino) en tiempo real y a la velocidad que elijas. Cada salida enciende un LED y cada entrada es un botón; el LED de la placa (L en el pin 13 del Uno, el azul en el GPIO 2 del ESP32) también se enciende. PRINT aparece en el monitor serie y la línea que se ejecuta se resalta en el editor. Si cambias el programa mientras corre, la placa vuelve a empezar.
 
 - **Microcontrolador · ESP32** — C para ESP-IDF. GPIO 0 a 48. `WAIT` es obligatorio en los ciclos sin fin para no activar el watchdog.
 
@@ -260,7 +256,7 @@ LOOP
 
 ### Ruta de pruebas · del editor a la placa virtual
 
-Usa cada ejemplo como un programa completo en un proyecto de prueba. En el editor, selecciona «Bloques + código» para comparar las dos vistas. En ESP32 o Arduino Uno, usa «Bloques + placa» para ver los GPIO simulados.
+Usa cada ejemplo como un programa completo en un proyecto de prueba. En el editor, activa las vistas Editor y Traducción para comparar el programa con el código generado. En ESP32 o Arduino Uno, activa Editor y Placa para ver los GPIO simulados.
 
 #### Editor · primera salida
 
@@ -270,9 +266,9 @@ suma = suma + 3
 PRINT suma
 ```
 
-En la simulación debe aparecer `5`. Cambia el `3` por `4` desde un bloque. Comprueba que se actualiza el código, que la salida es `6` y que el cambio se conserva tras guardar y volver a abrir el HTML.
+En la simulación debe aparecer `5`. Cambia el `3` por `4` en el texto. Comprueba que se actualiza el código, que la salida es `6` y que el cambio se conserva tras guardar y volver a abrir el HTML.
 
-#### Editor · ciclos, decisiones y bloques sueltos
+#### Editor · ciclos y decisiones
 
 ```basic
 LET paso = 1
@@ -284,7 +280,7 @@ DO UNTIL paso > 4
 LOOP
 ```
 
-La salida de `PRINT` debe ser `2` y `4`. Deja el `IF` completo en reposo y comprueba que se guarda como comentario con su hijo. Reincorpóralo antes de la suma y verifica que recuperas la misma salida.
+La salida de `PRINT` debe ser `2` y `4`. Usa «Reproducir línea a línea» y comprueba que la línea resaltada entra en el `IF` solo cuando `paso` es par.
 
 #### Placa virtual · una salida
 
@@ -367,7 +363,7 @@ El estado de cada término indica cómo se puede usar hoy en el editor.
 
 ### Mwongozo wa kuanza
 
-Chagua wasifu wa ubao unaotumia. Unaweza kuandika Axom BASIC au kupanga vizuizi. Jaribu programu kwenye kiigaji, kisha linganisha Axom BASIC na msimbo wa ubao.
+Chagua wasifu wa ubao unaotumia. Andika programu kwa Axom BASIC; upau wa maagizo upande wa kushoto hukusaidia kuingiza kila amri. Jaribu programu kwenye kiigaji, kisha linganisha Axom BASIC na msimbo wa ubao.
 
 | Amri | Kazi yake |
 | --- | --- |
@@ -396,7 +392,7 @@ CALL OnyeshaMaraMbili(3)
 
 ### Panduan awal
 
-Pilih profil papan yang kamu gunakan. Kamu dapat menulis Axom BASIC atau menyusun blok. Uji program di simulator, lalu bandingkan Axom BASIC dengan kode untuk papan tujuan.
+Pilih profil papan yang kamu gunakan. Tulis program dalam Axom BASIC; bilah instruksi di kiri membantu menyisipkan setiap perintah. Uji program di simulator, lalu bandingkan Axom BASIC dengan kode untuk papan tujuan.
 
 | Perintah | Kegunaan |
 | --- | --- |

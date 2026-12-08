@@ -10,7 +10,7 @@ A project by / Un proyecto de Axom Technologies LLC
 
 > **Languages:** English is the default on this page. Spanish, Portuguese, French, Swahili, and Indonesian are also available here. The glossary includes an introductory guide in Swahili and Indonesian.
 
-![The Axom BASIC greenhouse project: blocks on the left and a virtual Arduino with sensors on the right](imagenes/invernadero.png)
+![The Axom BASIC greenhouse project: the Axom BASIC program on the left and a virtual Arduino with sensors on the right](imagenes/invernadero.png)
 
 ---
 
@@ -20,7 +20,7 @@ A project by / Un proyecto de Axom Technologies LLC
 
 ### Start here
 
-1. **Watch the one-minute demo.** Follow a program from blocks to text and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
+1. **Watch the one-minute demo.** Follow a program from the editor to the generated code and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
 2. **Read a short program.** In the [glossary and examples](GLOSARIO.md#english), start with the button and LED example to see how an input, an `IF` condition, and an output fit together.
 3. **Try a classroom discussion.** In the [greenhouse demo](imagenes/invernadero-en.gif), predict when the relay will turn on. Then compare your prediction with what the virtual board does.
 
@@ -28,7 +28,7 @@ The videos and glossary are available from this public page. If you are testing 
 
 ### What it is
 
-Axom BASIC is **one learning environment for electronics and programming**. A learner can start by reading a resistor, build circuits with LEDs and transistors without any board, then program an **Arduino** or **ESP32** with blocks that are also text, and finally combine both in projects with sensors, motors and connected apps.
+Axom BASIC is **one learning environment for electronics and programming**. A learner can start by reading a resistor, build circuits with LEDs and transistors without any board, then program an **Arduino** or **ESP32** in a simple text BASIC, and finally combine both in projects with sensors, motors and connected apps.
 
 The goal is that students do not learn electronics *or* programming, but **both together**: the base for **IoT**, **mechatronics**, robotics and any future project that mixes circuits and code, at home or in the classroom.
 
@@ -40,7 +40,7 @@ Every screen has the same layout: tools on the left, the canvas in the middle, v
 |---|---|---|
 | 1 · Learn | **Electronics → Learn** | Colour code, ceramic capacitors, Ohm's law, identify parts, symbols and circuits |
 | 2 · Design | **Electronics → Design** | Build circuits without a board: LEDs, resistors, diodes, transistors, sensors, motors; measure with a multimeter |
-| 3 · Program | **Program** | Blocks and Axom BASIC text, always the same program; simulate it step by step |
+| 3 · Program | **Program** | Write Axom BASIC with help from the instruction rail; simulate it step by step and see the running line |
 | 4 · Board | **Board** | Run it on a virtual Arduino or ESP32 with its circuit, then on the real board |
 | 5 · Combine | Projects | Sensors, motors, relays and a phone app: IoT and mechatronics projects |
 
@@ -50,14 +50,14 @@ Every screen has the same layout: tools on the left, the canvas in the middle, v
 
 ### From BASIC to C, C++ and Python
 
-Axom BASIC is the starting language, simple enough to read on day one. The editor translates each program into **C for ESP32**, **C++ for Arduino** and **Python for Raspberry Pi**, and the **Compare** view puts them side by side. Learners see that an `IF`, a loop or a pin is the same idea in every language, so moving on to C, C++ or Python later is a next step, not a fresh start. Blocks and Axom BASIC text can both be edited, and every change shows up at once in the C, C++ or Python code.
+Axom BASIC is the starting language, simple enough to read on day one. The editor translates each program into **C for ESP32**, **C++ for Arduino** and **Python for Raspberry Pi**, and the **Translation** view shows them next to the Axom BASIC text. Learners see that an `IF`, a loop or a pin is the same idea in every language, so moving on to C, C++ or Python later is a next step, not a fresh start. Every change in the Axom BASIC text shows up at once in the C, C++ or Python code, and the lines that match the line you are editing are highlighted.
 
-![Blocks, Axom BASIC and the generated Python shown side by side in the Compare view](imagenes/comparar-python-en.png)
+![Axom BASIC and the generated Python shown side by side in the Translation view, with the matching line highlighted](imagenes/comparar-python-en.png)
 
 ### What it does
 
 - **Electronics without a board.** Colour code, Ohm's law, identify activity and a circuit designer with 17 parts: resistors, potentiometer, LDR, NTC, capacitors, diodes, zener, LEDs, RGB LED, NPN and PNP transistors, buzzer and motor. [Step-by-step tutorials](tutoriales/README.md).
-- **Blocks and text at the same time.** The same program as blocks and as a simple BASIC.
+- **A text editor made for learning.** Line numbers, automatic indentation and an instruction rail: one click inserts an instruction with its template at the cursor, and a right-click opens its help.
 - **Two languages.** The editor, help and messages are in Spanish and English, and you switch with one click. More languages are planned.
 - **Virtual board.** The program runs in the browser on a drawn Arduino Uno or ESP32, with its LEDs, resistors, relays, buzzers, buttons and sensors. Sensors move in their own units: humidity in %, temperature in °C.
 - **Circuit and parts list.** The program gives the list of parts to buy and a pin-by-pin wiring table.
@@ -70,9 +70,9 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 🎬 **[Download the presentation video (MP4, 1 minute)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)** · silent, with English captions. The animations below show the same without downloading anything.
 
-**Blocks and text are the same program:** change the text and the block changes.
+**Write with the instruction rail:** pick an instruction on the left and it is inserted where the cursor is, already indented. When you simulate, the line that is running is highlighted.
 
-![WAIT 3000 is changed to 1000 in the text and the Wait block becomes 1000 ms](imagenes/texto-en.gif)
+![The Axom BASIC editor with the instruction rail on the left, line numbers and the running line highlighted](imagenes/editor-en.png)
 
 **The virtual board runs the program** and the editor generates real code for Arduino.
 
@@ -107,7 +107,7 @@ Donations help keep it growing: new parts, more languages, testing with real boa
 
 ### Por dónde empezar
 
-1. **Mira la demostración de un minuto.** Sigue un programa desde los bloques hasta el texto y la placa virtual. [Video en español](videos/presentacion-es.mp4)
+1. **Mira la demostración de un minuto.** Sigue un programa desde el editor hasta el código generado y la placa virtual. [Video en español](videos/presentacion-es.mp4)
 2. **Lee un programa corto.** Empieza por el botón y el LED del [glosario con ejemplos](GLOSARIO.md#español) para ver cómo se relacionan una entrada, una condición `IF` y una salida.
 3. **Úsalo en clase.** En la [demostración del invernadero](imagenes/invernadero-es.gif), predice cuándo se encenderá el relé y compara tu respuesta con lo que hace la placa virtual.
 
@@ -115,7 +115,7 @@ Los videos y el glosario se pueden consultar desde esta página pública. Si est
 
 ### Qué es
 
-Axom BASIC es **un solo entorno para aprender electrónica y programación**. El estudiante puede empezar leyendo una resistencia, armar circuitos con LED y transistores sin ninguna placa, después programar un **Arduino** o un **ESP32** con bloques que también son texto y, al final, combinar las dos cosas en proyectos con sensores, motores y apps conectadas.
+Axom BASIC es **un solo entorno para aprender electrónica y programación**. El estudiante puede empezar leyendo una resistencia, armar circuitos con LED y transistores sin ninguna placa, después programar un **Arduino** o un **ESP32** en un BASIC de texto sencillo y, al final, combinar las dos cosas en proyectos con sensores, motores y apps conectadas.
 
 El objetivo es que no se aprenda electrónica *o* programación, sino **las dos juntas**: la base para **IoT**, **mecatrónica**, robótica y cualquier proyecto futuro que una circuitos y código, en casa o en clase.
 
@@ -127,7 +127,7 @@ Todas las pantallas tienen la misma forma: las herramientas a la izquierda, el l
 |---|---|---|
 | 1 · Aprender | **Electrónica → Aprender** | Código de colores, capacitores cerámicos, ley de Ohm, identificar componentes, símbolos y circuitos |
 | 2 · Diseñar | **Electrónica → Diseñar** | Armar circuitos sin placa: LED, resistencias, diodos, transistores, sensores, motores; medir con el multímetro |
-| 3 · Programar | **Programa** | Bloques y texto Axom BASIC, siempre el mismo programa; simularlo paso a paso |
+| 3 · Programar | **Programa** | Escribir Axom BASIC con ayuda de la barra de instrucciones; simularlo paso a paso viendo la línea que se ejecuta |
 | 4 · Placa | **Placa** | Ejecutarlo en un Arduino o ESP32 virtual con su circuito y después en la placa real |
 | 5 · Combinar | Proyectos | Sensores, motores, relés y una app de teléfono: proyectos de IoT y mecatrónica |
 
@@ -137,14 +137,14 @@ Todas las pantallas tienen la misma forma: las herramientas a la izquierda, el l
 
 ### De BASIC a C, C++ y Python
 
-Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer día. El editor traduce cada programa a **C para ESP32**, **C++ para Arduino** y **Python para Raspberry Pi**, y la vista **Comparar** los pone uno al lado del otro. El estudiante ve que un `IF`, un ciclo o un pin son la misma idea en todos los lenguajes; así, pasar después a C, C++ o Python es un paso más y no empezar de cero. Se puede editar tanto en bloques como en el texto Axom BASIC, y cada cambio se ve al instante en el código C, C++ o Python.
+Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer día. El editor traduce cada programa a **C para ESP32**, **C++ para Arduino** y **Python para Raspberry Pi**, y la vista **Traducción** lo muestra junto al texto Axom BASIC. El estudiante ve que un `IF`, un ciclo o un pin son la misma idea en todos los lenguajes; así, pasar después a C, C++ o Python es un paso más y no empezar de cero. Cada cambio en el texto Axom BASIC se ve al instante en el código C, C++ o Python, y se resaltan las líneas que corresponden a la línea que estás editando.
 
-![Bloques, Axom BASIC y el Python generado, uno al lado del otro en la vista Comparar](imagenes/comparar-python-es.png)
+![Axom BASIC y el Python generado, uno al lado del otro en la vista Traducción, con la línea correspondiente resaltada](imagenes/comparar-python-es.png)
 
 ### Qué hace
 
 - **Electrónica sin placa.** Código de colores, ley de Ohm, actividad Identificar y un diseñador de circuitos con 17 componentes: resistencias, potenciómetro, LDR, NTC, capacitores, diodos, zener, LED, LED RGB, transistores NPN y PNP, zumbador y motor. [Tutoriales paso a paso](tutoriales/README.md).
-- **Bloques y texto a la vez.** El mismo programa en bloques y en un BASIC sencillo.
+- **Un editor de texto pensado para aprender.** Números de línea, sangría automática y una barra de instrucciones: con un clic se inserta la instrucción con su plantilla donde está el cursor, y con clic derecho se abre su ayuda.
 - **En dos idiomas.** El editor, la ayuda y los mensajes están en español y en inglés, y se cambia de idioma con un clic. Se añadirán más idiomas.
 - **Placa virtual.** El programa corre en el navegador sobre un Arduino Uno o un ESP32 dibujado, con sus LED, resistencias, relés, zumbadores, botones y sensores. Los sensores se mueven en su unidad: humedad en %, temperatura en °C.
 - **Circuito y lista de materiales.** Del programa sale la lista de componentes que hay que comprar y la tabla de conexiones pin a pin.
@@ -157,9 +157,9 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 
 🎬 **[Descargar el video de presentación (MP4, 1 minuto)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español. Las animaciones de abajo muestran lo mismo sin descargar nada.
 
-**Bloques y texto son el mismo programa:** cambias el texto y el bloque cambia.
+**Escribe con la barra de instrucciones:** eliges una instrucción a la izquierda y se inserta donde está el cursor, ya con su sangría. Al simular, se resalta la línea que se está ejecutando.
 
-![Se cambia WAIT 3000 por 1000 en el texto y el bloque Esperar pasa a 1000 ms](imagenes/texto-es.gif)
+![El editor de Axom BASIC con la barra de instrucciones a la izquierda, números de línea y la línea en ejecución resaltada](imagenes/editor-es.png)
 
 **La placa virtual ejecuta el programa** y el editor genera el código real para Arduino.
 
@@ -171,7 +171,7 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 
 | Semáforo con Arduino Uno | Decimales y azar con ESP32 |
 |---|---|
-| ![Bloques del semáforo y la placa Arduino virtual con tres LED](imagenes/semaforo.png) | ![Termómetro con decimales en un ESP32 virtual con un potenciómetro](imagenes/esp32-decimales.png) |
+| ![Programa del semáforo en Axom BASIC y la placa Arduino virtual con tres LED](imagenes/semaforo.png) | ![Programa de decimales y azar en Axom BASIC y un ESP32 virtual con un potenciómetro y un LED](imagenes/esp32-decimales.png) |
 
 ### Hacia dónde va
 
@@ -193,7 +193,7 @@ Las donaciones ayudan a seguir desarrollándolo: nuevos componentes, más idioma
 
 ## Português
 
-Axom BASIC é um único ambiente para aprender **eletrônica e programação**: ler componentes, montar circuitos sem placa e depois programar **Arduino** e **ESP32** com blocos que também são texto. Tem uma placa virtual com LEDs, sensores e relés, gera código real em C, C++ e Python e funciona sem instalar nada. É a base para projetos de IoT e mecatrônica.
+Axom BASIC é um único ambiente para aprender **eletrônica e programação**: ler componentes, montar circuitos sem placa e depois programar **Arduino** e **ESP32** em um BASIC de texto simples. Tem uma placa virtual com LEDs, sensores e relés, gera código real em C, C++ e Python e funciona sem instalar nada. É a base para projetos de IoT e mecatrônica.
 
 🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
@@ -201,7 +201,7 @@ Axom BASIC é um único ambiente para aprender **eletrônica e programação**: 
 
 ## Français
 
-Axom BASIC est un environnement unique pour apprendre **l'électronique et la programmation** : lire les composants, monter des circuits sans carte, puis programmer **Arduino** et **ESP32** avec des blocs qui sont aussi du texte. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code en C, C++ et Python et fonctionne sans rien installer. C'est la base pour des projets d'IoT et de mécatronique.
+Axom BASIC est un environnement unique pour apprendre **l'électronique et la programmation** : lire les composants, monter des circuits sans carte, puis programmer **Arduino** et **ESP32** dans un BASIC textuel simple. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code en C, C++ et Python et fonctionne sans rien installer. C'est la base pour des projets d'IoT et de mécatronique.
 
 🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
 
@@ -211,13 +211,13 @@ Axom BASIC est un environnement unique pour apprendre **l'électronique et la pr
 
 ## Kiswahili
 
-Axom BASIC ni kihariri cha kujifunzia programu za Arduino na ESP32. Unaweza kupanga vizuizi, kuona maagizo yake katika Axom BASIC, na kujaribu programu kwenye ubao pepe kabla ya kutumia ubao halisi.
+Axom BASIC ni kihariri cha kujifunzia programu za Arduino na ESP32. Unaandika maagizo kwa Axom BASIC rahisi, unaona msimbo wa C, C++ au Python unaotokana nayo, na kujaribu programu kwenye ubao pepe kabla ya kutumia ubao halisi.
 
 [Soma mwongozo wa kuanza kwa Kiswahili](GLOSARIO.md#kiswahili)
 
 ## Bahasa Indonesia
 
-Axom BASIC adalah editor untuk belajar memprogram Arduino dan ESP32. Susun blok, lihat perintahnya dalam Axom BASIC, lalu uji program pada papan virtual sebelum menggunakan perangkat fisik.
+Axom BASIC adalah editor untuk belajar memprogram Arduino dan ESP32. Tulis perintah dalam Axom BASIC yang sederhana, lihat kode C, C++ atau Python yang dihasilkan, lalu uji program pada papan virtual sebelum menggunakan perangkat fisik.
 
 [Baca panduan awal Bahasa Indonesia](GLOSARIO.md#bahasa-indonesia)
 
