@@ -4,6 +4,10 @@
 
 **Learn electronics and programming in one environment** · **Aprender electrónica y programación en un solo entorno**
 
+### ▶ [Open the editor / Abrir el editor: axombasic.com/editor](https://axombasic.com/editor/)
+
+Free, in the browser, nothing to install · Gratis, en el navegador, sin instalar nada · [axombasic.com](https://axombasic.com)
+
 A project by / Un proyecto de Axom Technologies LLC
 
 [English](#english) · [Español](#español) · [Português](#português) · [Français](#français) · [Kiswahili](#kiswahili) · [Bahasa Indonesia](#bahasa-indonesia)
@@ -16,15 +20,16 @@ A project by / Un proyecto de Axom Technologies LLC
 
 ## English
 
-> Preview version in development. This page presents the project; the source code is not public yet.
+> Open beta. The editor is free at **[axombasic.com/editor](https://axombasic.com/editor/)**. This page presents the project; the source code is not public yet.
 
 ### Start here
 
-1. **Watch the one-minute demo.** Follow a program from the editor to the generated code and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
-2. **Read a short program.** In the [glossary and examples](GLOSARIO.md#english), start with the button and LED example to see how an input, an `IF` condition, and an output fit together.
-3. **Try a classroom discussion.** In the [greenhouse demo](imagenes/invernadero-en.gif), predict when the relay will turn on. Then compare your prediction with what the virtual board does.
+1. **Open the editor** at [axombasic.com/editor](https://axombasic.com/editor/) in Chrome, Edge, Firefox or Safari. To upload to a real board over USB, use Chrome or Edge.
+2. **Watch the one-minute demo.** Follow a program from the editor to the generated code and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
+3. **Read a short program.** In the [glossary and examples](GLOSARIO.md#english), start with the button and LED example to see how an input, an `IF` condition, and an output fit together.
+4. **Try a classroom discussion.** In the [greenhouse demo](imagenes/invernadero-en.gif), predict when the relay will turn on. Then compare your prediction with what the virtual board does.
 
-The videos and glossary are available from this public page. If you are testing a preview of the editor, use the same examples to compare what you expect with what the simulator shows. [Share a question or report a problem](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
+The videos and glossary are available from this public page. Open the same examples in the [editor](https://axombasic.com/editor/) to compare what you expect with what the simulator shows. [Share a question or report a problem](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
 
 ### What it is
 
@@ -58,13 +63,14 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 - **Electronics without a board.** Colour code, Ohm's law, identify activity and a circuit designer with 17 parts: resistors, potentiometer, LDR, NTC, capacitors, diodes, zener, LEDs, RGB LED, NPN and PNP transistors, buzzer and motor. [Step-by-step tutorials](tutoriales/README.md).
 - **A text editor made for learning.** Line numbers, automatic indentation and an instruction rail: one click inserts an instruction with its template at the cursor, and a right-click opens its help.
-- **Two languages.** The editor, help and messages are in Spanish and English, and you switch with one click. More languages are planned.
+- **Four languages.** The editor, help and messages are in English, Spanish, Portuguese and French, and you switch with one click.
 - **Virtual board.** The program runs in the browser on a drawn Arduino Uno or ESP32, with its LEDs, resistors, relays, buzzers, buttons and sensors. Sensors move in their own units: humidity in %, temperature in °C.
 - **Circuit and parts list.** The program gives the list of parts to buy and a pin-by-pin wiring table.
 - **Real code for the board.** It generates C for ESP32 (ESP-IDF), C++ for Arduino and Python for Raspberry Pi.
-- **Recognizes the board** plugged in by USB (ESP32 or Arduino) from Chrome or Edge.
+- **Recognizes the board** plugged in by USB from Chrome or Edge, and shows its chip and module: for example ESP32-S3 N16R8 (16 MB flash, 8 MB PSRAM) or ATmega328P.
+- **Uploads to the real board** over USB, with no IDE: ESP32 (with MicroPython) and Arduino Uno, Nano and Pro Mini, clones included.
 - **Test phone app.** The board sends data to an app and receives commands from it.
-- **Nothing to install.** The whole editor is a single file that opens with a double click, even offline.
+- **Nothing to install.** The editor opens in the browser at [axombasic.com/editor](https://axombasic.com/editor/).
 
 ### See it in action
 
@@ -103,15 +109,16 @@ Donations help keep it growing: new parts, more languages, testing with real boa
 
 ## Español
 
-> Versión preliminar en desarrollo. Esta página presenta el proyecto; el código fuente todavía no es público.
+> Beta abierta. El editor es gratis en **[axombasic.com/editor](https://axombasic.com/editor/)**. Esta página presenta el proyecto; el código fuente todavía no es público.
 
 ### Por dónde empezar
 
-1. **Mira la demostración de un minuto.** Sigue un programa desde el editor hasta el código generado y la placa virtual. [Video en español](videos/presentacion-es.mp4)
-2. **Lee un programa corto.** Empieza por el botón y el LED del [glosario con ejemplos](GLOSARIO.md#español) para ver cómo se relacionan una entrada, una condición `IF` y una salida.
-3. **Úsalo en clase.** En la [demostración del invernadero](imagenes/invernadero-es.gif), predice cuándo se encenderá el relé y compara tu respuesta con lo que hace la placa virtual.
+1. **Abre el editor** en [axombasic.com/editor](https://axombasic.com/editor/) con Chrome, Edge, Firefox o Safari. Para cargar programas en una placa real por USB, usa Chrome o Edge.
+2. **Mira la demostración de un minuto.** Sigue un programa desde el editor hasta el código generado y la placa virtual. [Video en español](videos/presentacion-es.mp4)
+3. **Lee un programa corto.** Empieza por el botón y el LED del [glosario con ejemplos](GLOSARIO.md#español) para ver cómo se relacionan una entrada, una condición `IF` y una salida.
+4. **Úsalo en clase.** En la [demostración del invernadero](imagenes/invernadero-es.gif), predice cuándo se encenderá el relé y compara tu respuesta con lo que hace la placa virtual.
 
-Los videos y el glosario se pueden consultar desde esta página pública. Si estás probando una versión preliminar del editor, usa los mismos ejemplos para contrastar tu predicción con lo que muestra el simulador. [Comparte una pregunta o reporta un problema](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
+Los videos y el glosario se pueden consultar desde esta página pública. Abre los mismos ejemplos en el [editor](https://axombasic.com/editor/) para contrastar tu predicción con lo que muestra el simulador. [Comparte una pregunta o reporta un problema](https://github.com/RaulOrtizAxom/axom-basic-info/issues)
 
 ### Qué es
 
@@ -145,13 +152,14 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 
 - **Electrónica sin placa.** Código de colores, ley de Ohm, actividad Identificar y un diseñador de circuitos con 17 componentes: resistencias, potenciómetro, LDR, NTC, capacitores, diodos, zener, LED, LED RGB, transistores NPN y PNP, zumbador y motor. [Tutoriales paso a paso](tutoriales/README.md).
 - **Un editor de texto pensado para aprender.** Números de línea, sangría automática y una barra de instrucciones: con un clic se inserta la instrucción con su plantilla donde está el cursor, y con clic derecho se abre su ayuda.
-- **En dos idiomas.** El editor, la ayuda y los mensajes están en español y en inglés, y se cambia de idioma con un clic. Se añadirán más idiomas.
+- **En cuatro idiomas.** El editor, la ayuda y los mensajes están en español, inglés, portugués y francés, y se cambia de idioma con un clic.
 - **Placa virtual.** El programa corre en el navegador sobre un Arduino Uno o un ESP32 dibujado, con sus LED, resistencias, relés, zumbadores, botones y sensores. Los sensores se mueven en su unidad: humedad en %, temperatura en °C.
 - **Circuito y lista de materiales.** Del programa sale la lista de componentes que hay que comprar y la tabla de conexiones pin a pin.
 - **Código real para la placa.** Genera C para ESP32 (ESP-IDF), C++ para Arduino y Python para Raspberry Pi.
-- **Reconoce la placa** conectada por USB (ESP32 o Arduino) desde Chrome o Edge.
+- **Reconoce la placa** conectada por USB desde Chrome o Edge, y muestra su chip y su módulo: por ejemplo ESP32-S3 N16R8 (16 MB de flash y 8 MB de PSRAM) o ATmega328P.
+- **Carga el programa en la placa real** por USB, sin IDE: ESP32 (con MicroPython) y Arduino Uno, Nano y Pro Mini, también los compatibles.
 - **App de teléfono de prueba.** La placa envía datos a una app y recibe órdenes de ella.
-- **Sin instalar nada.** Todo el editor es un solo archivo que se abre con doble clic, también sin internet.
+- **Sin instalar nada.** El editor se abre en el navegador, en [axombasic.com/editor](https://axombasic.com/editor/).
 
 ### Véalo en acción
 
@@ -195,7 +203,7 @@ Las donaciones ayudan a seguir desarrollándolo: nuevos componentes, más idioma
 
 Axom BASIC é um único ambiente para aprender **eletrônica e programação**: ler componentes, montar circuitos sem placa e depois programar **Arduino** e **ESP32** em um BASIC de texto simples. Tem uma placa virtual com LEDs, sensores e relés, gera código real em C, C++ e Python e funciona sem instalar nada. É a base para projetos de IoT e mecatrônica.
 
-🌐 Por enquanto o editor está em **espanhol e inglês**; o suporte a mais idiomas, incluindo o português, está planejado. Versão preliminar em desenvolvimento. Você pode apoiar o projeto com o botão **Sponsor** desta página.
+▶ **[Abrir o editor: axombasic.com/editor](https://axombasic.com/editor/)** · grátis, no navegador. O editor já está em **português**, espanhol, inglês e francês. Beta aberto. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
 🎬 Vídeo de apresentação (1 minuto, legendas em inglês): [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
@@ -203,7 +211,7 @@ Axom BASIC é um único ambiente para aprender **eletrônica e programação**: 
 
 Axom BASIC est un environnement unique pour apprendre **l'électronique et la programmation** : lire les composants, monter des circuits sans carte, puis programmer **Arduino** et **ESP32** dans un BASIC textuel simple. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code en C, C++ et Python et fonctionne sans rien installer. C'est la base pour des projets d'IoT et de mécatronique.
 
-🌐 Pour l'instant, l'éditeur est disponible en **espagnol et en anglais** ; d'autres langues, dont le français, sont prévues. Version préliminaire en cours de développement. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
+▶ **[Ouvrir l'éditeur : axombasic.com/editor](https://axombasic.com/editor/)** · gratuit, dans le navigateur. L'éditeur est disponible en **français**, espagnol, anglais et portugais. Bêta ouverte. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
 
 🎬 Vidéo de présentation (1 minute, sous-titres en anglais) : [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
@@ -213,12 +221,12 @@ Axom BASIC est un environnement unique pour apprendre **l'électronique et la pr
 
 Axom BASIC ni kihariri cha kujifunzia programu za Arduino na ESP32. Unaandika maagizo kwa Axom BASIC rahisi, unaona msimbo wa C, C++ au Python unaotokana nayo, na kujaribu programu kwenye ubao pepe kabla ya kutumia ubao halisi.
 
-[Soma mwongozo wa kuanza kwa Kiswahili](GLOSARIO.md#kiswahili)
+▶ [Fungua kihariri: axombasic.com/editor](https://axombasic.com/editor/) · [Soma mwongozo wa kuanza kwa Kiswahili](GLOSARIO.md#kiswahili)
 
 ## Bahasa Indonesia
 
 Axom BASIC adalah editor untuk belajar memprogram Arduino dan ESP32. Tulis perintah dalam Axom BASIC yang sederhana, lihat kode C, C++ atau Python yang dihasilkan, lalu uji program pada papan virtual sebelum menggunakan perangkat fisik.
 
-[Baca panduan awal Bahasa Indonesia](GLOSARIO.md#bahasa-indonesia)
+▶ [Buka editor: axombasic.com/editor](https://axombasic.com/editor/) · [Baca panduan awal Bahasa Indonesia](GLOSARIO.md#bahasa-indonesia)
 
 Copyright © 2026 Axom Technologies LLC. Todos los derechos reservados · All rights reserved. Las imágenes y textos de esta página no pueden reutilizarse sin permiso · The images and text on this page may not be reused without permission.
