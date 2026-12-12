@@ -6,7 +6,7 @@ On the **circuit table** you build circuits by dragging parts from one dot to an
 
 ## The table
 
-In the **Electronics** tab, click **Build circuits**.
+In the **Electronics** tab, click **Projects**.
 
 - On the left are the **tools**: Select, Measure, and the parts (wire, battery, resistor, LED, switch, push button, potentiometer, capacitor and buzzer).
 - In the middle is the **table** with its dots.

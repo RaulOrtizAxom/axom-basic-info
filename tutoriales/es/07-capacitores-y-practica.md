@@ -4,7 +4,7 @@
 
 ## Dos tipos de capacitor
 
-En la paleta de **Armar circuitos**, el grupo **Capacitores** tiene dos piezas:
+En la paleta de **Proyectos**, el grupo **Capacitores** tiene dos piezas:
 
 - **Electrolítico:** grande, con polaridad (+ y −). Su valor viene escrito, por ejemplo `2200 µF`.
 - **Cerámico:** pequeño, sin polaridad. Su valor viene en un **código de 3 cifras**.
@@ -42,7 +42,7 @@ Las opciones incorrectas se parecen a la correcta (un cero de más, cifras inver
 
 ## Identificar componentes
 
-En el grupo **Aprender**, pulse **Identificar**. Hay tres tipos de pregunta:
+En el grupo **Prácticas**, pulse **Identificar**. Hay tres tipos de pregunta:
 
 - **¿Qué componente es?** — se ve la pieza y usted dice su nombre.
 - **¿Qué símbolo es?** — se ve el símbolo del esquema.

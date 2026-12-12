@@ -8,8 +8,8 @@ A resistor is too small to print a number on. That is why its value is painted a
 
 ## Open the activity
 
-1. Open the editor and go to the **Electronics** tab.
-2. In the **Learn** group, click **Colour code**.
+1. Open the editor at [axombasic.com/editor](https://axombasic.com/editor/) and go to the **Electronics** tab.
+2. In the **Practice** group, click **Colour code**.
 
 ## Each colour is a number
 

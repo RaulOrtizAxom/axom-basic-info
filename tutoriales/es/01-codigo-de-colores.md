@@ -8,8 +8,8 @@ Una resistencia es demasiado pequeña para escribirle un número. Por eso su val
 
 ## Abrir la actividad
 
-1. Abra el editor y vaya a la pestaña **Electrónica**.
-2. En el grupo **Aprender**, pulse **Código de colores**.
+1. Abra el editor en [axombasic.com/editor](https://axombasic.com/editor/) y vaya a la pestaña **Electrónica**.
+2. En el grupo **Prácticas**, pulse **Código de colores**.
 
 ## Cada color es un número
 

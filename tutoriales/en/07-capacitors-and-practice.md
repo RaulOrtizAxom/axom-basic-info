@@ -4,7 +4,7 @@
 
 ## Two kinds of capacitor
 
-In the **Build circuits** palette, the **Capacitors** group has two parts:
+In the **Projects** palette, the **Capacitors** group has two parts:
 
 - **Electrolytic:** large and polarised (+ and −). Its value is printed, for example `2200 µF`.
 - **Ceramic:** small, no polarity. Its value is a **3-digit code**.
@@ -42,7 +42,7 @@ The wrong options look like the right one (an extra zero, swapped digits), so re
 
 ## Identify parts
 
-In the **Learn** group, click **Identify**. There are three kinds of question:
+In the **Practice** group, click **Identify**. There are three kinds of question:
 
 - **Which part is it?** — you see the part and name it.
 - **Which symbol is it?** — you see the schematic symbol.

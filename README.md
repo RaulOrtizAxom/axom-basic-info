@@ -1,6 +1,6 @@
 # Axom BASIC
 
-[Glossary and examples / Glosario y ejemplos](GLOSARIO.md) · [Electronics tutorials / Tutoriales de electrónica](tutoriales/README.md)
+[Glossary and examples / Glosario y ejemplos](GLOSARIO.md) · [Tutorials: electronics and programming / Tutoriales: electrónica y programación](tutoriales/README.md)
 
 **Learn electronics and programming in one environment** · **Aprender electrónica y programación en un solo entorno**
 
@@ -43,13 +43,13 @@ Every screen has the same layout: tools on the left, the canvas in the middle, v
 
 | Step | Where | What the learner does |
 |---|---|---|
-| 1 · Learn | **Electronics → Learn** | Colour code, ceramic capacitors, Ohm's law, identify parts, symbols and circuits |
-| 2 · Design | **Electronics → Design** | Build circuits without a board: LEDs, resistors, diodes, transistors, sensors, motors; measure with a multimeter |
+| 1 · Practice | **Electronics → Practice** | Colour code, ceramic capacitors, Ohm's law, identify parts, symbols and circuits |
+| 2 · Projects | **Electronics → Projects** | Build circuits without a board: LEDs, resistors, diodes, transistors, sensors, motors; measure with a multimeter |
 | 3 · Program | **Program** | Write Axom BASIC with help from the instruction rail; simulate it step by step and see the running line |
 | 4 · Board | **Board** | Run it on a virtual Arduino or ESP32 with its circuit, then on the real board |
 | 5 · Combine | Projects | Sensors, motors, relays and a phone app: IoT and mechatronics projects |
 
-| Learn: identify parts and circuits | Design: an automatic fan with an NTC and a transistor |
+| Practice: identify parts and circuits | Projects: an automatic fan with an NTC and a transistor |
 |---|---|
 | ![Identify activity: which circuit is it? with four answers](imagenes/electronica-aprender-en.png) | ![Circuit design without a board: the NTC heats up, the transistor conducts and the motor turns](imagenes/electronica-disenar-en.png) |
 
@@ -61,7 +61,7 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 ### What it does
 
-- **Electronics without a board.** Colour code, Ohm's law, identify activity and a circuit designer with 17 parts: resistors, potentiometer, LDR, NTC, capacitors, diodes, zener, LEDs, RGB LED, NPN and PNP transistors, buzzer and motor. [Step-by-step tutorials](tutoriales/README.md).
+- **Electronics without a board.** Colour code, Ohm's law, identify activity and a circuit designer with 17 parts: resistors, potentiometer, LDR, NTC, capacitors, diodes, zener, LEDs, RGB LED, NPN and PNP transistors, buzzer and motor. [Step-by-step tutorials](tutoriales/README.md), plus a 10-lesson programming course from the first PRINT to a real board.
 - **A text editor made for learning.** Line numbers, automatic indentation and an instruction rail: one click inserts an instruction with its template at the cursor, and a right-click opens its help.
 - **Four languages.** The editor, help and messages are in English, Spanish, Portuguese and French, and you switch with one click.
 - **Virtual board.** The program runs in the browser on a drawn Arduino Uno or ESP32, with its LEDs, resistors, relays, buzzers, buttons and sensors. Sensors move in their own units: humidity in %, temperature in °C.
@@ -132,13 +132,13 @@ Todas las pantallas tienen la misma forma: las herramientas a la izquierda, el l
 
 | Paso | Dónde | Qué hace el estudiante |
 |---|---|---|
-| 1 · Aprender | **Electrónica → Aprender** | Código de colores, capacitores cerámicos, ley de Ohm, identificar componentes, símbolos y circuitos |
-| 2 · Diseñar | **Electrónica → Diseñar** | Armar circuitos sin placa: LED, resistencias, diodos, transistores, sensores, motores; medir con el multímetro |
+| 1 · Prácticas | **Electrónica → Prácticas** | Código de colores, capacitores cerámicos, ley de Ohm, identificar componentes, símbolos y circuitos |
+| 2 · Proyectos | **Electrónica → Proyectos** | Armar circuitos sin placa: LED, resistencias, diodos, transistores, sensores, motores; medir con el multímetro |
 | 3 · Programar | **Programa** | Escribir Axom BASIC con ayuda de la barra de instrucciones; simularlo paso a paso viendo la línea que se ejecuta |
 | 4 · Placa | **Placa** | Ejecutarlo en un Arduino o ESP32 virtual con su circuito y después en la placa real |
 | 5 · Combinar | Proyectos | Sensores, motores, relés y una app de teléfono: proyectos de IoT y mecatrónica |
 
-| Aprender: identificar componentes y circuitos | Diseñar: un ventilador automático con NTC y transistor |
+| Prácticas: identificar componentes y circuitos | Proyectos: un ventilador automático con NTC y transistor |
 |---|---|
 | ![Actividad Identificar: ¿qué circuito es?, con cuatro respuestas](imagenes/electronica-aprender-es.png) | ![Diseño de circuitos sin placa: la NTC se calienta, el transistor conduce y el motor gira](imagenes/electronica-disenar-es.png) |
 
@@ -150,7 +150,7 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 
 ### Qué hace
 
-- **Electrónica sin placa.** Código de colores, ley de Ohm, actividad Identificar y un diseñador de circuitos con 17 componentes: resistencias, potenciómetro, LDR, NTC, capacitores, diodos, zener, LED, LED RGB, transistores NPN y PNP, zumbador y motor. [Tutoriales paso a paso](tutoriales/README.md).
+- **Electrónica sin placa.** Código de colores, ley de Ohm, actividad Identificar y un diseñador de circuitos con 17 componentes: resistencias, potenciómetro, LDR, NTC, capacitores, diodos, zener, LED, LED RGB, transistores NPN y PNP, zumbador y motor. [Tutoriales paso a paso](tutoriales/README.md), y un curso de programación de 10 lecciones, del primer PRINT a una placa real.
 - **Un editor de texto pensado para aprender.** Números de línea, sangría automática y una barra de instrucciones: con un clic se inserta la instrucción con su plantilla donde está el cursor, y con clic derecho se abre su ayuda.
 - **En cuatro idiomas.** El editor, la ayuda y los mensajes están en español, inglés, portugués y francés, y se cambia de idioma con un clic.
 - **Placa virtual.** El programa corre en el navegador sobre un Arduino Uno o un ESP32 dibujado, con sus LED, resistencias, relés, zumbadores, botones y sensores. Los sensores se mueven en su unidad: humedad en %, temperatura en °C.

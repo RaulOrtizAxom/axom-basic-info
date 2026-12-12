@@ -6,7 +6,7 @@ En la **mesa de circuitos** se arman circuitos arrastrando componentes de un pun
 
 ## La mesa
 
-En la pestaña **Electrónica**, pulse **Armar circuitos**.
+En la pestaña **Electrónica**, pulse **Proyectos**.
 
 - A la izquierda están las **herramientas**: Seleccionar, Medir, y los componentes (cable, pila, resistencia, LED, interruptor, pulsador, potenciómetro, capacitor y zumbador).
 - En el centro está la **mesa** con sus puntos.
