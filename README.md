@@ -25,7 +25,7 @@ A project by / Un proyecto de Axom Technologies LLC
 ### Start here
 
 1. **Open the editor** at [axombasic.com/editor](https://axombasic.com/editor/) in Chrome, Edge, Firefox or Safari. To upload to a real board over USB, use Chrome or Edge.
-2. **Watch the one-minute demo.** Follow a program from the editor to the generated code and then to the virtual board. [English demo video](videos/presentacion-en.mp4)
+2. **Watch the 1½-minute demo.** Follow a program from the editor to the generated code, the virtual board and the circuit table. [English demo video](videos/presentacion-en.mp4)
 3. **Read a short program.** In the [glossary and examples](GLOSARIO.md#english), start with the button and LED example to see how an input, an `IF` condition, and an output fit together.
 4. **Try a classroom discussion.** In the [greenhouse demo](imagenes/invernadero-en.gif), predict when the relay will turn on. Then compare your prediction with what the virtual board does.
 
@@ -74,15 +74,19 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 ### See it in action
 
-🎬 **[Download the presentation video (MP4, 1 minute)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)** · silent, with English captions. The animations below show the same without downloading anything.
+🎬 **[Download the presentation video (MP4, 1½ minutes)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)** · silent, with English captions. The animations below show the same without downloading anything.
 
 **Write with the instruction rail:** pick an instruction on the left and it is inserted where the cursor is, already indented. When you simulate, the line that is running is highlighted.
 
 ![The Axom BASIC editor with the instruction rail on the left, line numbers and the running line highlighted](imagenes/editor-en.png)
 
+**Type, see the real code, test line by line:**
+
+![A traffic light program is typed, its C++ for Arduino appears beside it, and the simulation lights each line](imagenes/programa-en.gif)
+
 **The virtual board runs the program** and the editor generates real code for Arduino.
 
-![The traffic light runs on the virtual Arduino, then the generated C++ code is shown](imagenes/semaforo-en.gif)
+![The traffic light runs on the virtual Arduino and each running line lights up](imagenes/semaforo-en.gif)
 
 **With sensors:** the soil dries out, the red LED and the pump turn on; someone comes near the proximity sensor.
 
@@ -114,7 +118,7 @@ Donations help keep it growing: new parts, more languages, testing with real boa
 ### Por dónde empezar
 
 1. **Abre el editor** en [axombasic.com/editor](https://axombasic.com/editor/) con Chrome, Edge, Firefox o Safari. Para cargar programas en una placa real por USB, usa Chrome o Edge.
-2. **Mira la demostración de un minuto.** Sigue un programa desde el editor hasta el código generado y la placa virtual. [Video en español](videos/presentacion-es.mp4)
+2. **Mira la demostración de minuto y medio.** Sigue un programa desde el editor hasta el código generado, la placa virtual y la mesa de circuitos. [Video en español](videos/presentacion-es.mp4)
 3. **Lee un programa corto.** Empieza por el botón y el LED del [glosario con ejemplos](GLOSARIO.md#español) para ver cómo se relacionan una entrada, una condición `IF` y una salida.
 4. **Úsalo en clase.** En la [demostración del invernadero](imagenes/invernadero-es.gif), predice cuándo se encenderá el relé y compara tu respuesta con lo que hace la placa virtual.
 
@@ -163,15 +167,19 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 
 ### Véalo en acción
 
-🎬 **[Descargar el video de presentación (MP4, 1 minuto)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español. Las animaciones de abajo muestran lo mismo sin descargar nada.
+🎬 **[Descargar el video de presentación (MP4, 1 minuto y medio)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español. Las animaciones de abajo muestran lo mismo sin descargar nada.
 
 **Escribe con la barra de instrucciones:** eliges una instrucción a la izquierda y se inserta donde está el cursor, ya con su sangría. Al simular, se resalta la línea que se está ejecutando.
 
 ![El editor de Axom BASIC con la barra de instrucciones a la izquierda, números de línea y la línea en ejecución resaltada](imagenes/editor-es.png)
 
+**Escriba, vea el código real y pruébelo línea a línea:**
+
+![Se escribe un programa de semáforo, aparece su C++ para Arduino al lado y la simulación ilumina cada línea](imagenes/programa-es.gif)
+
 **La placa virtual ejecuta el programa** y el editor genera el código real para Arduino.
 
-![El semáforo corre en el Arduino virtual y después se muestra el código C++ generado](imagenes/semaforo-es.gif)
+![El semáforo corre en el Arduino virtual y cada línea que se ejecuta se ilumina](imagenes/semaforo-es.gif)
 
 **Con sensores:** se seca el suelo, se enciende el LED rojo y la bomba; alguien se acerca al sensor de proximidad.
 
@@ -205,7 +213,7 @@ Axom BASIC é um único ambiente para aprender **eletrônica e programação**: 
 
 ▶ **[Abrir o editor: axombasic.com/editor](https://axombasic.com/editor/)** · grátis, no navegador. O editor já está em **português**, espanhol, inglês e francês. Beta aberto. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
-🎬 Vídeo de apresentação (1 minuto, legendas em inglês): [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
+🎬 Vídeo de apresentação (1 minuto e meio, legendas em inglês): [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
 ## Français
 
@@ -213,7 +221,7 @@ Axom BASIC est un environnement unique pour apprendre **l'électronique et la pr
 
 ▶ **[Ouvrir l'éditeur : axombasic.com/editor](https://axombasic.com/editor/)** · gratuit, dans le navigateur. L'éditeur est disponible en **français**, espagnol, anglais et portugais. Bêta ouverte. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
 
-🎬 Vidéo de présentation (1 minute, sous-titres en anglais) : [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
+🎬 Vidéo de présentation (1 minute 30, sous-titres en anglais) : [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
 ---
 
