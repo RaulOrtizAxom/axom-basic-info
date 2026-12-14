@@ -6,6 +6,8 @@
 
 ### ▶ [Open the editor / Abrir el editor: axombasic.com/editor](https://axombasic.com/editor/)
 
+### ▶ [New: Axom BASIC Studio / Nuevo: Axom BASIC Studio: axombasic.com/studio](https://axombasic.com/studio/)
+
 Free, in the browser, nothing to install · Gratis, en el navegador, sin instalar nada · [axombasic.com](https://axombasic.com)
 
 A project by / Un proyecto de Axom Technologies LLC
@@ -92,6 +94,23 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 ![Greenhouse: soil moisture drops, the red LED and the pump turn on, and the IR sensor detects someone](imagenes/invernadero-en.gif)
 
+
+### New: Axom BASIC Studio
+
+**[Axom BASIC Studio](https://axombasic.com/studio/)** is the second editor of the same language, for software without boards: console programs, apps with screens, games and small databases for PC, tablet and phone. Everything below is free; only the AI help will be PRO.
+
+- **Databases in the style of dBase.** A bar with inverted colours moves through the list. Use the physical keyboard like a professional program (↑ ↓, Home, End, Page Up, Page Down, Enter, Esc) or the mouse: one click picks the row, a second click opens it. Students program their own lists with `ON KEY "DOWN"` and `HIGHLIGHT row`.
+- **Old style or modern.** The same program looks like a green-on-black terminal or like a modern app. Each record is edited with fields and written to a file with `SAVE` and `LOAD`.
+- **Games and graphics.** A maze with buttons, a ball bouncing down a staircase and drawings with `DRAW`.
+- **Four languages.** Studio, its glossary and its 14 examples are in English, Spanish, Portuguese (Brazil) and French, comments and variable names included.
+
+![The car dealership example: the green bar moves with the arrow keys, jumps with End, Home and Page Down, and Enter opens the record](imagenes/studio-teclado-en.gif)
+
+| Old style: the list | Modern: a record |
+|---|---|
+| ![Car dealership list in green on black, with row 4 marked](imagenes/studio-dbase-en.png) | ![Record 8 of the car dealership with its fields](imagenes/studio-ficha-en.png) |
+
+![The ant and the maze example in Axom BASIC Studio](imagenes/studio-juego-en.png)
 
 ### Where it is going
 
@@ -189,6 +208,27 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 |---|---|
 | ![Programa del semáforo en Axom BASIC y la placa Arduino virtual con tres LED](imagenes/semaforo.png) | ![Programa de decimales y azar en Axom BASIC y un ESP32 virtual con un potenciómetro y un LED](imagenes/esp32-decimales.png) |
 
+### Nuevo: Axom BASIC Studio
+
+**[Axom BASIC Studio](https://axombasic.com/studio/)** es el segundo editor del mismo lenguaje, para software sin placas: programas de consola, apps con pantallas, juegos y pequeñas bases de datos para PC, tablet y teléfono. Todo lo de abajo es gratis; solo la ayuda con IA será PRO.
+
+- **Bases de datos al estilo dBase.** Una barra con los colores invertidos recorre la lista. Se maneja con el teclado físico, como un programa profesional (↑ ↓, Inicio, Fin, Re Pág, Av Pág, Enter, Esc), o con el mouse: un clic elige la fila y un segundo clic la abre. Los estudiantes programan sus propias listas con `ON KEY "DOWN"` y `HIGHLIGHT fila`.
+- **Estilo antiguo o moderno.** El mismo programa se ve como una terminal verde sobre negro o como una app de hoy. Cada ficha se edita con campos y se graba en un archivo con `SAVE` y `LOAD`.
+- **Juegos y gráficos.** Un laberinto con botones, una pelota que rebota por una escalera y dibujos con `DRAW`.
+- **En cuatro idiomas.** Studio, su glosario y sus 14 ejemplos están en español, inglés, portugués (Brasil) y francés, con los comentarios y los nombres de las variables traducidos.
+
+![El ejemplo del concesionario: la barra verde baja con las flechas, salta con Fin, Inicio y Av Pág, y Enter abre la ficha](imagenes/studio-teclado-es.gif)
+
+| Estilo antiguo: la lista | Moderno: una ficha |
+|---|---|
+| ![Lista del concesionario en verde sobre negro, con la fila 4 marcada](imagenes/studio-dbase-es.png) | ![La ficha 8 del concesionario con sus campos](imagenes/studio-ficha-es.png) |
+
+| Studio em português | Studio en français |
+|---|---|
+| ![Axom BASIC Studio em português: a concessionária de carros](imagenes/studio-lista-pt.png) | ![Axom BASIC Studio en français : le glossaire](imagenes/studio-glosario-fr.png) |
+
+![El ejemplo La hormiga y el laberinto en Axom BASIC Studio](imagenes/studio-juego-es.png)
+
 ### Hacia dónde va
 
 - Probarlo con placas reales en clase.
@@ -213,6 +253,10 @@ Axom BASIC é um único ambiente para aprender **eletrônica e programação**: 
 
 ▶ **[Abrir o editor: axombasic.com/editor](https://axombasic.com/editor/)** · grátis, no navegador. O editor já está em **português**, espanhol, inglês e francês. Beta aberto. Você pode apoiar o projeto com o botão **Sponsor** desta página.
 
+**Novo: [Axom BASIC Studio](https://axombasic.com/studio/)**, o mesmo idioma para programas sem placa: telas, jogos e bancos de dados no estilo dBase, que se percorrem com o teclado (↑ ↓, Home, End, Page Up, Page Down, Enter, Esc) ou com o mouse. O Studio, o glossário e os 14 exemplos já estão em português. Grátis.
+
+![Axom BASIC Studio em português: a concessionária de carros](imagenes/studio-lista-pt.png)
+
 🎬 Vídeo de apresentação (1 minuto e meio, legendas em inglês): [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
 ## Français
@@ -220,6 +264,10 @@ Axom BASIC é um único ambiente para aprender **eletrônica e programação**: 
 Axom BASIC est un environnement unique pour apprendre **l'électronique et la programmation** : lire les composants, monter des circuits sans carte, puis programmer **Arduino** et **ESP32** dans un BASIC textuel simple. Il propose une carte virtuelle avec des LED, des capteurs et des relais, génère du vrai code en C, C++ et Python et fonctionne sans rien installer. C'est la base pour des projets d'IoT et de mécatronique.
 
 ▶ **[Ouvrir l'éditeur : axombasic.com/editor](https://axombasic.com/editor/)** · gratuit, dans le navigateur. L'éditeur est disponible en **français**, espagnol, anglais et portugais. Bêta ouverte. Vous pouvez soutenir le projet avec le bouton **Sponsor** de cette page.
+
+**Nouveau : [Axom BASIC Studio](https://axombasic.com/studio/)**, le même langage pour des programmes sans carte : écrans, jeux et bases de données à la manière de dBase, que l'on parcourt au clavier (↑ ↓, Début, Fin, Page préc., Page suiv., Entrée, Échap) ou à la souris. Studio, son glossaire et ses 14 exemples sont déjà en français. Gratuit.
+
+![Axom BASIC Studio en français : le glossaire](imagenes/studio-glosario-fr.png)
 
 🎬 Vidéo de présentation (1 minute 30, sous-titres en anglais) : [MP4](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)
 
