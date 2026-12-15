@@ -78,6 +78,8 @@ Axom BASIC is the starting language, simple enough to read on day one. The edito
 
 🎬 **[Download the presentation video (MP4, 1½ minutes)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-en.mp4)** · silent, with English captions. The animations below show the same without downloading anything.
 
+**30-second videos:** [an Arduino traffic light](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/led-en.mp4) · [BASIC next to its C++, line by line](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/codigo-en.mp4) · [a greenhouse with sensors and a burnt LED](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/sensores-en.mp4)
+
 **Write with the instruction rail:** pick an instruction on the left and it is inserted where the cursor is, already indented. When you simulate, the line that is running is highlighted.
 
 ![The Axom BASIC editor with the instruction rail on the left, line numbers and the running line highlighted](imagenes/editor-en.png)
@@ -187,6 +189,8 @@ Axom BASIC es el lenguaje de partida, tan sencillo que se lee desde el primer d�
 ### Véalo en acción
 
 🎬 **[Descargar el video de presentación (MP4, 1 minuto y medio)](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/presentacion-es.mp4)** · sin sonido, con subtítulos en español. Las animaciones de abajo muestran lo mismo sin descargar nada.
+
+**Videos de 30 segundos:** [un semáforo con Arduino](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/led-es.mp4) · [BASIC junto a su C++, línea por línea](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/codigo-es.mp4) · [un invernadero con sensores y un LED quemado](https://github.com/RaulOrtizAxom/axom-basic-info/raw/main/videos/sensores-es.mp4)
 
 **Escribe con la barra de instrucciones:** eliges una instrucción a la izquierda y se inserta donde está el cursor, ya con su sangría. Al simular, se resalta la línea que se está ejecutando.
 
